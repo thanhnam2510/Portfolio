@@ -10,6 +10,7 @@ import shotPerf from '@/assets/images/teamflow/perf-manager.jpg'
 export const teamflow = {
   logo: teamflowLogo,
   liveUrl: 'https://thanhnam2510.github.io/ProjectPersional_Landingpage/',
+  demoSourceUrl: 'https://github.com/thanhnam2510/teamflow_demo',
   shots: [
     { key: 'home', src: shotHome },
     { key: 'kanban', src: shotKanban },
@@ -27,21 +28,54 @@ export const teamflow = {
   ],
 }
 
-/** Client and company projects. Copy lives in `projects.<key>` in the locale files. */
-export const clientProjects = [
+/** Case studies grouped by employer. Translated copy lives in the project locales. */
+export const clientProjectGroups = [
   {
-    key: 'mfott',
-    teamSize: 5,
-    technologies: ['.NET Core 3', 'Angular 8', 'Microservices', 'DDD', 'RabbitMQ', 'Stored Procedures', 'Email', 'Postman', 'SQL Server'],
+    key: 'amaris',
+    projects: [
+      {
+        key: 'digitalizationParameter',
+        technologies: ['C#', 'ASP.NET Core', 'EF Core', 'Angular', 'SQL Server', 'Progress SQL', 'SignalR', 'WebSCADA', 'REST APIs', 'Swagger'],
+      },
+      {
+        key: 'mfott',
+        teamSize: 5,
+        technologies: ['C#', '.NET Core 3', 'Angular 8', 'SQL Server', 'Stored Procedures', 'Microservices', 'DDD', 'RabbitMQ', 'REST APIs', 'Email'],
+      },
+      {
+        key: 'mexApp',
+        technologies: ['C#', 'ASP.NET Web Forms', 'SQL', 'Stored Procedures', 'Cpk'],
+      },
+    ],
   },
   {
-    key: 'congLuongCom',
-    teamSize: 4,
-    technologies: ['React', '.NET 9', 'Azure', 'MySQL', 'SQL Server', 'Postman', 'REST API'],
+    key: 'sevago',
+    projects: [
+      {
+        key: 'congLuongCom',
+        teamSize: 4,
+        technologies: ['React', '.NET 9', 'Azure', 'MySQL', 'SQL Server', 'REST APIs', 'Postman'],
+      },
+    ],
   },
   {
-    key: 'pandaloyalty',
-    teamSize: 5,
-    technologies: ['NodeJS', 'C# (.NET Core 3.1)', 'MySQL', 'Docker', 'Zalo API', 'KiotViet API', 'QR Code Scanner', 'MVC', 'Swagger', 'Postman'],
+    key: 'aegona',
+    projects: [
+      {
+        key: 'pandaloyalty',
+        teamSize: 5,
+        technologies: ['Node.js', 'C# (.NET Core 3.1)', 'MySQL', 'Docker', 'Zalo API', 'KiotViet API', 'QR', 'MVC', 'Swagger'],
+      },
+      {
+        key: 'plantManagement',
+        teamSize: 5,
+        technologies: ['C#', 'NestJS', 'Angular', 'Tailwind CSS', 'REST APIs', 'Zalo API', 'Postman'],
+      },
+      {
+        key: 'saleMiniapp',
+        teamSize: 4,
+        technologies: ['React', 'JavaScript', 'Docker', 'REST APIs', 'Zalo API', 'VNPay', 'KiotViet', 'Grab', 'Postman'],
+      },
+    ],
   },
 ]

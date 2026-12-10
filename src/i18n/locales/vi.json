@@ -56,10 +56,11 @@
       "type": "On-site",
       "employmentType": "Full-time",
       "descriptions": {
-        "desc1": "Phát triển web quản lý khóa học đào tạo kỹ năng cho nhân viên (MFOTT Elearning): phân quyền, assign khóa học, đánh giá nhân viên và báo cáo",
-        "desc2": "Xây dựng theo mô hình microservice và DDD với backend .NET Core 3 và frontend Angular 8; tích hợp gửi email, RabbitMQ và gọi stored procedures",
-        "desc3": "Phối hợp team phân tích yêu cầu, triển khai tính năng và đảm bảo chất lượng code trong môi trường production"
-      }
+        "desc1": "Phát triển và bảo trì ứng dụng cho nhà máy, gồm quản lý đào tạo, xem dữ liệu sản xuất và xác thực thông số máy.",
+        "desc2": "Xây dựng API .NET và giao diện Angular cho ký duyệt và báo cáo. Tích hợp dữ liệu WebSCADA, stored procedure SQL Server và đồng bộ trạng thái bằng SignalR.",
+        "desc3": "Phối hợp với nhóm sản xuất và kỹ sư dữ liệu để làm rõ yêu cầu, xử lý lỗi tích hợp, sai lệch dữ liệu và vấn đề đồng bộ."
+      },
+      "client": "Dự án khách hàng tại Bosch Đồng Nai"
     },
     "aegona": {
       "position": "Software Engineer",
@@ -93,11 +94,7 @@
     "title": "Dự án",
     "labels": {
       "role": "Vai trò",
-      "problem": "Vấn đề",
-      "challenge": "Thách thức",
-      "solution": "Giải pháp",
       "outcome": "Kết quả",
-      "demo": "Demo",
       "details": "Chi tiết dự án",
       "hide": "Thu gọn",
       "live": "Xem trang giới thiệu",
@@ -105,53 +102,20 @@
       "featured": "Dự án nổi bật",
       "stack": "Công nghệ",
       "engineering": "Điểm nhấn kỹ thuật",
-      "gallery": "Ảnh màn hình"
+      "gallery": "Ảnh màn hình",
+      "workflow": "Quy trình nghiệp vụ",
+      "contributions": "Phần tôi thực hiện",
+      "demoSource": "Xem mã nguồn demo tương tác trên GitHub"
     },
-    "team": "Team",
-    "pandaloyalty": {
-      "title": "PandaLoyalty - Customer Management Website",
-      "summary": "Nền tảng loyalty quản lý thành viên, điểm thưởng, quà tặng và tích hợp đa kênh.",
-      "problem": "Quy trình thưởng thủ công và dữ liệu POS/CRM phân tán.",
-      "challenge": "Trong quá trình tích hợp với hệ thống POS KiotViet, tôi gặp vấn đề API rate limiting gây ra lỗi giao dịch vào giờ cao điểm. Hệ thống cần xử lý 500+ request đồng thời trong khi đảm bảo tính nhất quán dữ liệu giữa nhiều hệ thống đối tác.",
-      "solution": "Tôi triển khai cơ chế retry với exponential backoff và tạo hệ thống queue sử dụng .NET Core Background Services. Tôi cũng thêm caching cho dữ liệu đối tác thường truy cập và áp dụng circuit breaker pattern để tránh lỗi lan truyền. Hợp tác với team lead để thiết kế kiến trúc và nhận feedback từ code review.",
-      "outcome": "Tự động hóa quy trình đổi điểm và tối ưu tích hợp, giảm thao tác thủ công. Hệ thống hiện xử lý 1000+ requests/phút với tỷ lệ thành công 99.5%.",
-      "role": "Fullstack Developer (C#/.NET, Integration)",
-      "demoUrl": "",
-      "linksNote": "Demo có thể trình bày khi được yêu cầu.",
-      "period": "03/2023 - 11/2025"
-    },
-    "mfott": {
-      "title": "MFOTT Elearning",
-      "summary": "Nền tảng e-learning quản lý khóa học đào tạo kỹ năng cho nhân viên: phân quyền, assign khóa học, đánh giá và báo cáo.",
-      "problem": "Doanh nghiệp cần hệ thống tập trung để quản lý đào tạo nội bộ, phân quyền người dùng và theo dõi tiến độ học tập của nhân viên.",
-      "challenge": "Hệ thống yêu cầu nhiều module liên kết (khóa học, phân quyền, đánh giá, báo cáo, email) trong kiến trúc microservice; cần đồng bộ dữ liệu qua message queue và gọi stored procedures hiệu quả.",
-      "solution": "Xây dựng theo mô hình microservice và DDD với backend .NET Core 3, frontend Angular 8. Tích hợp RabbitMQ cho giao tiếp bất đồng bộ, gửi email thông báo, và gọi stored procedures cho các nghiệp vụ phức tạp. Sử dụng Postman để kiểm thử API trong quá trình phát triển.",
-      "outcome": "Hoàn thiện luồng assign khóa học, đánh giá nhân viên và báo cáo đào tạo; hỗ trợ phân quyền linh hoạt và gửi thông báo email tự động.",
-      "role": "Fullstack Developer (.NET, Angular)",
-      "demoUrl": "",
-      "linksNote": "Demo có thể trình bày khi được yêu cầu.",
-      "period": "05/2026 - Hiện tại"
-    },
-    "congLuongCom": {
-      "title": "Công lương cơm",
-      "summary": "Phần mềm quản lý các công đoạn sản xuất vàng kho bãi: theo dõi công đoạn, chất lượng vàng và năng suất theo con người.",
-      "problem": "Quy trình sản xuất vàng kho bãi còn phân tán, khó theo dõi chất lượng và năng suất từng công đoạn theo nhân sự.",
-      "challenge": "Cần mô hình hóa nhiều công đoạn sản xuất, quản lý chất lượng vàng và đo năng suất theo người; đồng thời đảm bảo hiệu năng khi truy vấn dữ liệu lớn trên MySQL và SQL Server.",
-      "solution": "Phát triển fullstack với React và .NET 9, lưu trữ dữ liệu trên MySQL và SQL Server. Deploy ứng dụng lên Azure; dùng Postman để kiểm thử API và theo dõi luồng nghiệp vụ từng công đoạn.",
-      "outcome": "Hệ thống hỗ trợ theo dõi công đoạn sản xuất, kiểm soát chất lượng vàng và báo cáo năng suất theo nhân sự trên môi trường Azure.",
-      "role": "Fullstack Developer (React, .NET 9)",
-      "demoUrl": "",
-      "linksNote": "Demo có thể trình bày khi được yêu cầu.",
-      "period": "11/2025 - 05/2026"
-    },
-    "subtitle": "Sản phẩm tôi đã tự xây dựng và các dự án tham gia tại công ty.",
-    "others": "Dự án tại công ty",
+    "team": "Nhóm {count} người",
+    "subtitle": "TeamFlow cùng các dự án về sản xuất, chăm sóc khách hàng và thương mại điện tử.",
+    "others": "Dự án khách hàng và công ty",
     "teamflow": {
       "title": "TeamFlow",
       "tagline": "Nền tảng quản lý công việc và vận hành nội bộ cho doanh nghiệp",
       "summary": "TeamFlow gom toàn bộ hoạt động của một công ty vào một nơi: dự án và task, họp video, chat, chấm công, nghỉ phép, yêu cầu nội bộ, tài sản, ngân sách và đánh giá hiệu suất. Tôi tự thiết kế và phát triển toàn bộ frontend, backend và landing page.",
       "role": "Fullstack Developer — thiết kế, phát triển, triển khai",
-      "linksNote": "Có thể demo trực tiếp toàn bộ hệ thống khi được yêu cầu.",
+      "linksNote": "Bản demo HTML chạy độc lập trên trình duyệt với dữ liệu mẫu. Hướng dẫn mở demo nằm trong repo.",
       "groups": {
         "collaborate": {
           "title": "Cộng tác",
@@ -200,6 +164,102 @@
         "assets": "Quản lý tài sản",
         "perf": "Đánh giá hiệu suất"
       }
+    },
+    "groups": {
+      "amaris": "Amaris Consulting / Bosch Đồng Nai",
+      "sevago": "Sevago Careers",
+      "aegona": "Aegona"
+    },
+    "digitalizationParameter": {
+      "title": "Digitalization Parameter",
+      "period": "Năm 2026 (đến tháng 11)",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Ứng dụng sản xuất tại Bosch Đồng Nai dùng để xác thực chỉ số máy và ký duyệt thông số sản xuất trên hệ thống.",
+      "workflow": "Hệ thống đối chiếu chỉ số máy từ WebSCADA với thông số chuẩn. Nhân viên vận hành và trưởng ca ký duyệt ở từng bước. Nhóm sản xuất có thể tra cứu dữ liệu theo dây chuyền, công đoạn và máy.",
+      "contributions": [
+        "Xây dựng giao diện Angular và REST API bằng ASP.NET Core để kiểm tra thông số, cập nhật trạng thái và tra cứu báo cáo lịch sử.",
+        "Triển khai quy tắc ký duyệt và chuyển trạng thái theo ca. Dùng SignalR để đồng bộ thay đổi giữa giao diện và backend.",
+        "Viết truy vấn SQL lọc theo công đoạn, dây chuyền, máy, loại sản phẩm, ngày ký và trạng thái lưu trữ. Xử lý sai lệch dữ liệu và lỗi đồng bộ."
+      ],
+      "outcome": "Nhân viên vận hành và trưởng ca có thể kiểm tra chỉ số, xem tiến độ ký duyệt và tra cứu hồ sơ cũ trong cùng một quy trình."
+    },
+    "mfott": {
+      "title": "MFOTT Elearning",
+      "period": "Năm 2026 (đến tháng 11)",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Ứng dụng quản lý khóa đào tạo nội bộ, giao khóa cho nhân viên nhà máy, theo dõi thời hạn và tổ chức đào tạo lại.",
+      "workflow": "Quản trị viên lập khóa học, giao cho nhân viên, theo dõi tiến độ, xác định khóa quá hạn và lên lịch đào tạo lại. Báo cáo có thể xem và xuất dữ liệu.",
+      "contributions": [
+        "Phát triển REST API bằng C#/.NET và giao diện Angular 8 cho khóa học, phân công, lịch học và theo dõi học viên.",
+        "Xây dựng báo cáo hoàn thành, báo cáo quá hạn và chức năng xuất dữ liệu bằng truy vấn và stored procedure trên SQL Server.",
+        "Tích hợp RabbitMQ và email thông báo trong kiến trúc microservices hiện có. Xử lý lỗi tích hợp và sai lệch quy tắc đào tạo."
+      ],
+      "outcome": "Quản trị viên có thể xác định khóa đã quá hạn, bố trí đào tạo lại và xuất dữ liệu hoàn thành."
+    },
+    "mexApp": {
+      "title": "MexApp",
+      "period": "Năm 2026 (đến tháng 11)",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Ứng dụng xem kết quả sản xuất đã xử lý và nhập bộ dữ liệu chỉ số năng lực quá trình (Cpk).",
+      "workflow": "Người dùng nhập bộ dữ liệu Cpk và xem kết quả sản xuất sau xử lý. Kỹ sư dữ liệu phối hợp rà soát khi có chênh lệch ở dữ liệu nguồn hoặc bước biến đổi.",
+      "contributions": [
+        "Phát triển và bảo trì màn hình xem kết quả và nhập dữ liệu Cpk bằng C# và ASP.NET Web Forms.",
+        "Viết truy vấn SQL và stored procedure phục vụ lấy và biến đổi dữ liệu sản xuất.",
+        "Phối hợp với kỹ sư dữ liệu để truy nguyên chênh lệch và sửa lỗi ứng dụng, cơ sở dữ liệu."
+      ],
+      "outcome": "Người dùng có màn hình riêng để nhập Cpk và xem dữ liệu sản xuất đã xử lý."
+    },
+    "congLuongCom": {
+      "title": "Công lương cơm",
+      "period": "Tháng 11/2025 - 05/2026",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Ứng dụng theo dõi công đoạn chế tác vàng, kiểm soát chất lượng và báo cáo năng suất theo nhân sự.",
+      "workflow": "Ứng dụng ghi nhận công đoạn sản xuất và kết quả kiểm tra chất lượng vàng. Nhân sự phụ trách dùng dữ liệu để đối chiếu sản lượng theo người và theo công đoạn.",
+      "contributions": [
+        "Phát triển giao diện React và API .NET 9 cho theo dõi công đoạn, kiểm soát chất lượng và báo cáo năng suất.",
+        "Làm việc với dữ liệu sản xuất trên MySQL và SQL Server. Dùng Postman để kiểm thử API theo từng công đoạn.",
+        "Tham gia thiết kế tính năng, cải thiện hiệu năng, review code và kiểm thử ứng dụng triển khai trên Azure."
+      ],
+      "outcome": "Ứng dụng hỗ trợ theo dõi công đoạn, đối chiếu chất lượng vàng và xem báo cáo năng suất nhân sự."
+    },
+    "pandaloyalty": {
+      "title": "PandaLoyalty",
+      "period": "Tháng 03/2023 - 11/2025",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Nền tảng tích điểm, đổi quà và chăm sóc khách hàng đã triển khai cho hơn 15 khách hàng tại Việt Nam.",
+      "workflow": "Người mua tích điểm qua giao dịch và hoạt động đủ điều kiện, dùng điểm đổi quà và truy cập chương trình trên điện thoại. Doanh nghiệp kết nối với hệ thống bán hàng và các kênh chăm sóc khách hàng.",
+      "contributions": [
+        "Triển khai luồng tích điểm và đổi quà bằng C#, .NET Core 3.1, Node.js và MySQL.",
+        "Tích hợp KiotViet POS, Zalo Official Account cùng các dịch vụ thanh toán, giao hàng và mini-game.",
+        "Tham gia phát triển và triển khai bản dành cho khách hàng qua Docker, sử dụng Swagger khi làm việc với API."
+      ],
+      "outcome": "Triển khai cho hơn 15 khách hàng và cung cấp luồng tích điểm, đổi quà trên thiết bị di động."
+    },
+    "plantManagement": {
+      "title": "Website quản lý cây trồng",
+      "period": "Tháng 03-07/2024 và 05-09/2025",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Website giúp khách hàng đóng góp cây, kích hoạt cây bằng mã và theo dõi quá trình sinh trưởng.",
+      "workflow": "Sau khi đóng góp cây, khách hàng nhận mã kích hoạt và có thể xem vị trí, khu vực trồng, tình trạng và ảnh cập nhật theo thời gian.",
+      "contributions": [
+        "Xây dựng luồng đóng góp và kích hoạt cây bằng mã trên website.",
+        "Triển khai giao diện theo dõi sinh trưởng, vị trí, khu vực, tình trạng và hình ảnh.",
+        "Tích hợp tin tức doanh nghiệp và mini app. Làm việc với Angular, Tailwind CSS, NestJS, C# cùng REST API và Zalo API."
+      ],
+      "outcome": "Khách hàng có thể kích hoạt cây trực tuyến và tra cứu lại vị trí, ảnh và quá trình sinh trưởng."
+    },
+    "saleMiniapp": {
+      "title": "Sale Miniapp",
+      "period": "Tháng 07-12/2024",
+      "role": "Lập trình viên Fullstack",
+      "summary": "Mini app bán hàng bằng React hỗ trợ duyệt sản phẩm, đặt hàng, thanh toán và tra cứu lịch sử mua hàng.",
+      "workflow": "Người mua xem và lọc sản phẩm, thêm vào giỏ, đặt hàng, thanh toán qua VNPay rồi xem lịch sử đơn hàng và giao dịch.",
+      "contributions": [
+        "Phát triển danh mục sản phẩm, bộ lọc, giỏ hàng và luồng đặt hàng bằng React và JavaScript.",
+        "Kết nối giao diện với API backend. Xây dựng hồ sơ khách hàng, lịch sử đơn và lịch sử thanh toán.",
+        "Tích hợp Zalo, KiotViet, VNPay và Grab cho các luồng mua hàng, xử lý giao dịch và giao hàng. Xử lý lỗi tích hợp."
+      ],
+      "outcome": "Khách hàng có thể hoàn tất giao dịch và kiểm tra đơn hàng, thanh toán ngay trong mini app."
     }
   },
   "education": {

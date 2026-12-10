@@ -12,6 +12,17 @@
   }
 }
 
+.projects__group + .projects__group {
+  margin-top: $space-8;
+}
+
+.projects__group-title {
+  margin-bottom: $space-4;
+  color: $color-text;
+  font-size: $text-lg;
+  font-weight: $weight-bold;
+}
+
 .projects__grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
@@ -141,7 +152,7 @@
   border-left: 3px solid var(--block-accent);
   border-radius: 0 $radius-sm $radius-sm 0;
   background: var(--block-bg);
-  font-size: $text-sm;
+  font-size: $text-base;
   line-height: 1.6;
 
   dt {
@@ -154,12 +165,17 @@
     color: var(--color-neutral-700);
   }
 
-  &--challenge {
-    --block-accent: var(--color-warning-500);
-    --block-bg: var(--color-warning-50);
+  ul {
+    margin: 0;
+    padding-inline-start: 1.1rem;
+    list-style: disc;
+
+    li + li {
+      margin-top: $space-2;
+    }
   }
 
-  &--solution {
+  &--contributions {
     --block-accent: var(--color-primary-500);
     --block-bg: var(--color-primary-50);
   }
@@ -174,18 +190,4 @@
   margin-top: auto;
   padding-top: $space-4;
   border-top: 1px solid $color-border;
-}
-
-.project-card__links {
-  display: flex;
-  gap: $space-4;
-  margin-top: $space-4;
-  font-size: $text-sm;
-  font-weight: $weight-semibold;
-}
-
-.project-card__note {
-  margin-top: $space-4;
-  color: $color-text-subtle;
-  font-size: $text-sm;
 }

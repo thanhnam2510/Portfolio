@@ -122,6 +122,9 @@ const FeaturedProject = () => {
             <FaExternalLinkAlt aria-hidden="true" /> {t('projects.labels.live')}
           </Button>
           <p className="featured__note">{t('projects.teamflow.linksNote')}</p>
+          <a className="featured__demo-link" href={teamflow.demoSourceUrl} target="_blank" rel="noopener noreferrer">
+            {t('projects.labels.demoSource')}
+          </a>
         </div>
       </footer>
     </MotionArticle>

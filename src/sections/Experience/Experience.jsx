@@ -24,6 +24,7 @@ const Experience = () => {
                     <div>
                       <h3 className="timeline__role">{job.position}</h3>
                       <p className="timeline__company">{job.company}</p>
+                      {job.client && <p className="timeline__location">{job.client}</p>}
                       {job.location && <p className="timeline__location">{job.location}</p>}
                     </div>
                     <p className="timeline__period">{job.period}</p>
