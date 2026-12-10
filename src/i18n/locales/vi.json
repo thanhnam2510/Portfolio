@@ -14,21 +14,21 @@
   "hero": {
     "greeting": "Xin chào, tôi là",
     "name": "Nguyễn Hữu Thành Nam",
-    "title": "Middle Fullstack Developer · C#/.NET · React · Next.js · Node.js · Angular",
-    "description": "Tôi xây dựng backend vững chắc với C#/.NET và Node.js, tạo giao diện React và Next.js sạch, dễ bảo trì, và làm việc với nhiều database và công cụ hiện đại. Mạnh về full-stack development với chuyên môn đa dạng công nghệ.",
+    "title": "Middle Fullstack Software Engineer",
+    "description": "Tôi phát triển ứng dụng doanh nghiệp với C#, ASP.NET Core, EF Core, React, Angular và PostgreSQL.",
     "projectsBtn": "Xem dự án",
     "downloadCv": "Tải CV",
     "current": "Hiện tại: Software Engineer tại Amaris Consulting",
-    "years": "{years}+ năm xây dựng ứng dụng web có khả năng mở rộng",
+    "years": "{years}+ năm kinh nghiệm",
     "featured": "Xem dự án TeamFlow"
   },
   "about": {
     "title": "Giới thiệu",
-    "description1": "Tôi là Middle Fullstack Developer với hơn {years} năm kinh nghiệm xây dựng các ứng dụng web có khả năng mở rộng. Hành trình của tôi bắt đầu từ phân tích hệ thống và phát triển thành full-stack development, nơi tôi đã thành công triển khai hơn 15 ứng dụng production cho khách hàng ở nhiều ngành khác nhau.",
-    "description2": "Ở backend, tôi xây dựng RESTful API và dịch vụ với C#/.NET (ASP.NET Core, từ .NET Core 3.1 đến .NET 10) cùng Entity Framework Core, và Node.js với Express/NestJS. Tôi đã làm việc với kiến trúc microservice và DDD, message queue RabbitMQ, realtime với SignalR, cùng các cơ sở dữ liệu SQL Server, MySQL, PostgreSQL và MongoDB — chọn công cụ phù hợp cho từng bài toán.",
-    "description3": "Ở frontend, tôi phát triển ứng dụng Angular (signals, Angular Material) và React/Next.js với TypeScript, chú trọng kiến trúc component rõ ràng, hiệu năng và trải nghiệm người dùng; quen thuộc với SCSS và Tailwind CSS. Với dự án cá nhân TeamFlow, tôi tự đóng gói và triển khai bằng Docker và CI/CD, tích hợp họp video với LiveKit (WebRTC) và viết kiểm thử từ unit test đến e2e.",
-    "description4": "Ngoài coding, tôi mang đến kỹ năng giải quyết vấn đề mạnh mẽ, kinh nghiệm với phương pháp Agile/Scrum, và khả năng làm việc dưới áp lực để đáp ứng deadline chặt chẽ. Tôi đã dẫn dắt các team nhỏ với vai trò TechLead, thực hiện code review, và mentor các junior developers. Trình độ tiếng Anh của tôi là B2 (Efset 52), cho phép giao tiếp hiệu quả trong các team quốc tế.",
-    "description5": "Tôi đang tích cực tìm kiếm các cơ hội middle fullstack nơi tôi có thể sở hữu các tính năng từ thiết kế đến triển khai, làm việc với các tech stack hiện đại (C#/.NET, React, Node.js, Next.js, và nhiều công nghệ khác), và đóng góp vào các sản phẩm có ý nghĩa. Tôi đặc biệt quan tâm đến các vai trò tận dụng chuyên môn đa dạng về công nghệ của tôi trong khi cho phép tôi phát triển thành các trách nhiệm senior hơn.",
+    "summary": [
+      "Tôi là kỹ sư phần mềm fullstack có kinh nghiệm thực tế với C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular và PostgreSQL. Tôi phát triển RESTful API, tối ưu truy vấn SQL, xây dựng tính năng thời gian thực với SignalR và tích hợp API bên thứ ba.",
+      "Tôi có nền tảng về thiết kế hệ thống, microservices, ứng dụng doanh nghiệp và xử lý vấn đề kỹ thuật. Tôi từng dẫn dắt nhóm 4–5 lập trình viên và tự thiết kế, phát triển sản phẩm phần mềm fullstack.",
+      "Tôi sử dụng thành thạo các công cụ hỗ trợ lập trình bằng AI để viết mã, gỡ lỗi, tái cấu trúc mã, thiết kế giải pháp và viết tài liệu kỹ thuật."
+    ],
     "stats": {
       "clients": "Khách hàng đã phục vụ",
       "experience": "Năm kinh nghiệm",
@@ -154,7 +154,10 @@
         "Backend .NET 10 kiến trúc phân lớp (Controller → Service → Repository), EF Core 9 với MySQL và migrations",
         "Realtime qua SignalR cho chat, thông báo và trạng thái online; họp video với LiveKit",
         "Frontend Angular 22 zoneless với signals và Material 3; song ngữ Việt/Anh, giao diện sáng/tối",
-        "Kiểm thử nhiều lớp: unit test backend/frontend, test API và e2e trên trình duyệt"
+        "Kiểm thử nhiều lớp: unit test backend/frontend, test API và e2e trên trình duyệt",
+        "Tối ưu truy vấn EF Core bằng truy vấn chỉ đọc không theo dõi thay đổi và chỉ lấy các trường cần thiết. Dùng index ghép trên MySQL và phân trang theo con trỏ cho lịch sử chat.",
+        "Dùng công cụ hỗ trợ lập trình bằng AI để thiết kế phần mềm, tạo mã, gỡ lỗi, tái cấu trúc mã và viết tài liệu kỹ thuật.",
+        "Rà soát và kiểm chứng mã cũng như đề xuất kỹ thuật do AI tạo trước khi đưa vào ứng dụng."
       ],
       "shots": {
         "home": "Tổng quan",
@@ -171,7 +174,7 @@
       "aegona": "Aegona"
     },
     "digitalizationParameter": {
-      "title": "Digitalization Parameter",
+      "title": "Digitalization Parameter (DPR)",
       "period": "Năm 2026 (đến tháng 11)",
       "role": "Lập trình viên Fullstack",
       "summary": "Ứng dụng sản xuất tại Bosch Đồng Nai dùng để xác thực chỉ số máy và ký duyệt thông số sản xuất trên hệ thống.",
@@ -190,7 +193,7 @@
       "summary": "Ứng dụng quản lý khóa đào tạo nội bộ, giao khóa cho nhân viên nhà máy, theo dõi thời hạn và tổ chức đào tạo lại.",
       "workflow": "Quản trị viên lập khóa học, giao cho nhân viên, theo dõi tiến độ, xác định khóa quá hạn và lên lịch đào tạo lại. Báo cáo có thể xem và xuất dữ liệu.",
       "contributions": [
-        "Phát triển REST API bằng C#/.NET và giao diện Angular 8 cho khóa học, phân công, lịch học và theo dõi học viên.",
+        "Phát triển REST API bằng C# và .NET 10, cùng giao diện Angular 8 cho khóa học, phân công, lịch học và theo dõi học viên.",
         "Xây dựng báo cáo hoàn thành, báo cáo quá hạn và chức năng xuất dữ liệu bằng truy vấn và stored procedure trên SQL Server.",
         "Tích hợp RabbitMQ và email thông báo trong kiến trúc microservices hiện có. Xử lý lỗi tích hợp và sai lệch quy tắc đào tạo."
       ],

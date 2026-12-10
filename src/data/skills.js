@@ -51,6 +51,8 @@ export const skillCategories = [
       { name: 'MySQL', icon: SiMysql, color: '#00758F' },
       { name: 'PostgreSQL', icon: SiPostgresql, color: '#336791' },
       { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
+      { name: 'SQL Query Optimization', icon: TbDatabaseCog, color: '#0F766E' },
+      { name: 'Database Indexing', icon: TbDatabase, color: '#475569' },
     ],
   },
   {
@@ -73,13 +75,13 @@ export const skillCategories = [
       { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
       { name: 'Swagger', icon: SiSwagger, color: '#4E8B1F' },
       { name: 'VPS & Hosting', icon: TbServer2, color: '#475569' },
+      { name: 'AI-assisted Development', icon: TbBrain, color: '#9D174D' },
     ],
   },
   {
     key: 'learning',
     icon: TbBook,
     skills: [
-      { name: 'AI', icon: TbBrain, color: '#DB2777' },
       { name: 'Cloud', icon: TbCloud, color: '#0284C7' },
     ],
   },

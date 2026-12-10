@@ -5,8 +5,6 @@ import { useLanguage } from '@/i18n/useLanguage'
 import { profile } from '@/data/profile'
 import './About.scss'
 
-const PARAGRAPHS = ['description1', 'description2', 'description3', 'description4', 'description5']
-
 const About = () => {
   const { t } = useLanguage()
   const years = profile.yearsOfExperience
@@ -31,8 +29,8 @@ const About = () => {
             ))}
           </RevealGroup>
           <Reveal className="about__text">
-            {PARAGRAPHS.map((key) => (
-              <p key={key}>{t(`about.${key}`, { years })}</p>
+            {t('about.summary').map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
             ))}
           </Reveal>
         </div>

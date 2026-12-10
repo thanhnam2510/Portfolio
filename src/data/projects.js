@@ -35,12 +35,12 @@ export const clientProjectGroups = [
     projects: [
       {
         key: 'digitalizationParameter',
-        technologies: ['C#', 'ASP.NET Core', 'EF Core', 'Angular', 'SQL Server', 'Progress SQL', 'SignalR', 'WebSCADA', 'REST APIs', 'Swagger'],
+        technologies: ['C#', 'ASP.NET Core', 'EF Core', 'Angular', 'SQL Server', 'PostgreSQL', 'Progress SQL', 'SignalR', 'WebSCADA', 'REST APIs', 'Swagger'],
       },
       {
         key: 'mfott',
         teamSize: 5,
-        technologies: ['C#', '.NET Core 3', 'Angular 8', 'SQL Server', 'Stored Procedures', 'Microservices', 'DDD', 'RabbitMQ', 'REST APIs', 'Email'],
+        technologies: ['C#', '.NET 10', 'Angular 8', 'SQL Server', 'Stored Procedures', 'Microservices', 'DDD', 'RabbitMQ', 'REST APIs', 'Email'],
       },
       {
         key: 'mexApp',
@@ -69,7 +69,7 @@ export const clientProjectGroups = [
       {
         key: 'plantManagement',
         teamSize: 5,
-        technologies: ['C#', 'NestJS', 'Angular', 'Tailwind CSS', 'REST APIs', 'Zalo API', 'Postman'],
+        technologies: ['C#', 'NestJS', 'Angular', 'Tailwind CSS', 'PostgreSQL', 'REST APIs', 'Zalo API', 'Postman'],
       },
       {
         key: 'saleMiniapp',

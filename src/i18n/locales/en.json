@@ -14,21 +14,21 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Nguyen Huu Thanh Nam",
-    "title": "Middle Fullstack Developer · C#/.NET · React · Next.js · Node.js · Angular",
-    "description": "I build robust backend services with C#/.NET and Node.js, create clean React and Next.js interfaces, and work with various databases and modern tools. Strong in full-stack development with expertise across multiple technologies.",
+    "title": "Middle Fullstack Software Engineer",
+    "description": "I build enterprise applications with C#, ASP.NET Core, EF Core, React, Angular, and PostgreSQL.",
     "projectsBtn": "View Projects",
     "downloadCv": "Download CV",
     "current": "Currently: Software Engineer at Amaris Consulting",
-    "years": "{years}+ years building scalable web applications",
+    "years": "{years}+ years of experience",
     "featured": "Explore TeamFlow"
   },
   "about": {
     "title": "About",
-    "description1": "I'm a Middle Fullstack Developer with {years}+ years of experience building scalable web applications. My journey started with systems analysis and has evolved into full-stack development, where I've successfully delivered 15+ production applications for clients across various industries.",
-    "description2": "On the backend I build RESTful APIs and services with C#/.NET (ASP.NET Core, from .NET Core 3.1 to .NET 10) and Entity Framework Core, as well as Node.js with Express/NestJS. I've worked with microservice and DDD architectures, RabbitMQ messaging, real-time features with SignalR, and SQL Server, MySQL, PostgreSQL and MongoDB — choosing the right tool for each problem.",
-    "description3": "On the frontend I build Angular (signals, Angular Material) and React/Next.js applications in TypeScript, focusing on clean component architecture, performance and user experience, and I'm comfortable with SCSS and Tailwind CSS. For my personal project TeamFlow I containerised and shipped it with Docker and CI/CD, integrated video meetings with LiveKit (WebRTC), and wrote tests from unit to end-to-end.",
-    "description4": "Beyond coding, I bring strong problem-solving skills, experience with Agile/Scrum methodologies, and the ability to work under pressure to meet tight deadlines. I've led small teams as a TechLead, conducted code reviews, and mentored junior developers. My English level is B2 (Efset 52), enabling effective communication in international teams.",
-    "description5": "I'm actively seeking middle fullstack opportunities where I can take ownership of features from design to deployment, work with modern tech stacks (C#/.NET, React, Node.js, Next.js, and more), and contribute to meaningful products. I'm particularly interested in roles that leverage my diverse technical expertise while allowing me to grow into more senior responsibilities.",
+    "summary": [
+      "Fullstack Software Engineer with hands-on experience in C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular, and PostgreSQL. Skilled in RESTful API development, SQL query optimization, real-time communication using SignalR, and third-party API integrations.",
+      "Strong background in system design, microservices, enterprise applications, and technical problem-solving. Led a team of 4–5 developers and independently designed and developed fullstack software products.",
+      "Proficient in using AI-assisted development tools for coding, debugging, refactoring, solution design, and technical documentation."
+    ],
     "stats": {
       "clients": "Clients Served",
       "experience": "Years of Experience",
@@ -154,7 +154,10 @@
         ".NET 10 backend with a layered architecture (Controller → Service → Repository), EF Core 9 on MySQL with migrations",
         "Realtime via SignalR for chat, notifications and presence; video meetings on LiveKit",
         "Zoneless Angular 22 frontend with signals and Material 3; Vietnamese/English, light/dark themes",
-        "Tested at several levels: backend/frontend unit tests, API tests and browser e2e"
+        "Tested at several levels: backend/frontend unit tests, API tests and browser e2e",
+        "Applied EF Core query optimization through no-tracking reads and projections. Used composite MySQL indexes and cursor-based pagination for chat history.",
+        "Leveraged AI-assisted development tools for software design, code generation, debugging, refactoring, and technical documentation.",
+        "Reviewed and validated AI-generated code and technical recommendations before integrating them into the application."
       ],
       "shots": {
         "home": "Overview",
@@ -171,7 +174,7 @@
       "aegona": "Aegona"
     },
     "digitalizationParameter": {
-      "title": "Digitalization Parameter",
+      "title": "Digitalization Parameter (DPR)",
       "period": "2026 (through November)",
       "role": "Fullstack Developer",
       "summary": "Manufacturing application for validating machine readings and digitally signing off production parameters at Bosch Dong Nai.",
@@ -190,7 +193,7 @@
       "summary": "Internal training application for managing manufacturing courses, employee assignments, deadlines and retraining.",
       "workflow": "Training administrators create courses, assign employees and track completion, overdue training and retraining. Reports support review and export.",
       "contributions": [
-        "Developed C#/.NET REST APIs and Angular 8 interfaces for courses, assignments, scheduling and trainee progress.",
+        "Developed REST APIs in C# and .NET 10, and Angular 8 interfaces for courses, assignments, scheduling and trainee progress.",
         "Built completion and overdue reports and data export using SQL Server queries and stored procedures.",
         "Integrated RabbitMQ and email notifications in the existing microservices architecture. Investigated integration issues and defects in training rules."
       ],
