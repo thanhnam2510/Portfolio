@@ -58,7 +58,8 @@
       "descriptions": {
         "desc1": "Phát triển và bảo trì ứng dụng cho nhà máy, gồm quản lý đào tạo, xem dữ liệu sản xuất và xác thực thông số máy.",
         "desc2": "Xây dựng API .NET và giao diện Angular cho ký duyệt và báo cáo. Tích hợp dữ liệu WebSCADA, stored procedure SQL Server và đồng bộ trạng thái bằng SignalR.",
-        "desc3": "Phối hợp với nhóm sản xuất và kỹ sư dữ liệu để làm rõ yêu cầu, xử lý lỗi tích hợp, sai lệch dữ liệu và vấn đề đồng bộ."
+        "desc3": "Phối hợp với nhóm sản xuất và kỹ sư dữ liệu để làm rõ yêu cầu, xử lý lỗi tích hợp, sai lệch dữ liệu và vấn đề đồng bộ.",
+        "desc4": "Sử dụng Azure DevOps để triển khai các ứng dụng sản xuất tại Bosch Đồng Nai."
       },
       "client": "Dự án khách hàng tại Bosch Đồng Nai"
     },
@@ -84,9 +85,9 @@
       "type": "On-site",
       "employmentType": "Full-time",
       "descriptions": {
-        "desc1": "Phát triển phần mềm quản lý các công đoạn sản xuất vàng kho bãi: theo dõi công đoạn sản xuất, quản lý chất lượng vàng và năng suất công đoạn theo con người",
-        "desc2": "Xây dựng hệ thống với React và .NET 9, sử dụng MySQL cùng SQL Server; deploy dự án lên Azure",
-        "desc3": "Tham gia thiết kế tính năng, tối ưu hiệu năng và đảm bảo chất lượng code qua code review và testing"
+        "desc1": "Phát triển tính năng theo dõi công đoạn sản xuất, kiểm soát chất lượng vàng và báo cáo năng suất theo nhân sự.",
+        "desc2": "Phát triển với React và .NET 9. Sử dụng MySQL, SQL Server, Elasticsearch và Redis trong ứng dụng triển khai trên Azure.",
+        "desc3": "Tham gia thiết kế tính năng, cải thiện hiệu năng, rà soát mã và kiểm thử."
       }
     }
   },
@@ -220,7 +221,7 @@
       "workflow": "Ứng dụng ghi nhận công đoạn sản xuất và kết quả kiểm tra chất lượng vàng. Nhân sự phụ trách dùng dữ liệu để đối chiếu sản lượng theo người và theo công đoạn.",
       "contributions": [
         "Phát triển giao diện React và API .NET 9 cho theo dõi công đoạn, kiểm soát chất lượng và báo cáo năng suất.",
-        "Làm việc với dữ liệu sản xuất trên MySQL và SQL Server. Dùng Postman để kiểm thử API theo từng công đoạn.",
+        "Làm việc với MySQL, SQL Server, Elasticsearch và Redis. Dùng Postman để kiểm thử API theo từng công đoạn sản xuất.",
         "Tham gia thiết kế tính năng, cải thiện hiệu năng, review code và kiểm thử ứng dụng triển khai trên Azure."
       ],
       "outcome": "Ứng dụng hỗ trợ theo dõi công đoạn, đối chiếu chất lượng vàng và xem báo cáo năng suất nhân sự."

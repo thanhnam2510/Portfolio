@@ -54,7 +54,7 @@ export const clientProjectGroups = [
       {
         key: 'congLuongCom',
         teamSize: 4,
-        technologies: ['React', '.NET 9', 'Azure', 'MySQL', 'SQL Server', 'REST APIs', 'Postman'],
+        technologies: ['React', '.NET 9', 'Azure', 'MySQL', 'SQL Server', 'Elasticsearch', 'Redis', 'REST APIs', 'Postman'],
       },
     ],
   },

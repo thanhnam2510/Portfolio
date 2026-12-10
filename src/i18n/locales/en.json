@@ -58,7 +58,8 @@
       "descriptions": {
         "desc1": "Develop and maintain manufacturing web applications for employee training, production data review and machine parameter verification.",
         "desc2": "Build .NET APIs and Angular workflows for digital sign-off and reporting. Integrate WebSCADA data, SQL Server stored procedures and SignalR status updates.",
-        "desc3": "Work with production teams and data engineers to clarify requirements and resolve integration defects, data inconsistencies and synchronization issues."
+        "desc3": "Work with production teams and data engineers to clarify requirements and resolve integration defects, data inconsistencies and synchronization issues.",
+        "desc4": "Use Azure DevOps to deploy manufacturing applications for Bosch Dong Nai."
       },
       "client": "Client assignment at Bosch Dong Nai"
     },
@@ -84,9 +85,9 @@
       "type": "On-site",
       "employmentType": "Full-time",
       "descriptions": {
-        "desc1": "Develop software for gold warehouse production stage management: track production stages, gold quality control, and stage productivity by personnel",
-        "desc2": "Build the system with React and .NET 9, using MySQL and SQL Server; deploy the project on Azure",
-        "desc3": "Contribute to feature design, performance optimization, and code quality through reviews and testing"
+        "desc1": "Built features for a production application covering stage tracking, gold quality control and employee productivity reporting.",
+        "desc2": "Developed with React and .NET 9. Worked with MySQL, SQL Server, Elasticsearch and Redis on the application deployed to Azure.",
+        "desc3": "Contributed to feature design, performance improvements, code review and testing."
       }
     }
   },
@@ -220,7 +221,7 @@
       "workflow": "The application records production stages and gold quality results. Staff use the records to review output by employee and stage.",
       "contributions": [
         "Implemented React screens and .NET 9 APIs for stage tracking, quality control and productivity reporting.",
-        "Worked with MySQL and SQL Server for production data and validated stage-by-stage API flows with Postman.",
+        "Worked with MySQL, SQL Server, Elasticsearch and Redis, and validated production-stage API flows with Postman.",
         "Contributed to feature design, performance improvements and review and testing for the Azure deployment."
       ],
       "outcome": "Enabled production-stage tracking, gold quality checks and employee productivity reports in the application."

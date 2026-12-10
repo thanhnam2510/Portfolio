@@ -1,10 +1,10 @@
 import {
   SiAngular, SiReact, SiNextdotjs, SiTypescript, SiJavascript, SiHtml5, SiCss3, SiSass, SiTailwindcss,
-  SiMaterialdesign, SiDotnet, SiNodedotjs, SiNestjs, SiGraphql, SiMysql, SiPostgresql, SiMongodb,
+  SiMaterialdesign, SiDotnet, SiNodedotjs, SiNestjs, SiGraphql, SiMysql, SiPostgresql, SiMongodb, SiElasticsearch, SiRedis,
   SiRabbitmq, SiWebrtc, SiDocker, SiGithubactions, SiGit, SiPostman, SiSwagger,
 } from 'react-icons/si'
 import { DiMsqlServer } from 'react-icons/di'
-import { VscAzure } from 'react-icons/vsc'
+import { VscAzure, VscAzureDevops } from 'react-icons/vsc'
 import {
   TbBrandCSharp, TbDatabaseCog, TbApi, TbTopologyStar3, TbPlugConnected, TbServer2, TbBrain, TbCloud,
   TbLayout, TbServerBolt, TbDatabase, TbBolt, TbTools, TbBook,
@@ -51,6 +51,8 @@ export const skillCategories = [
       { name: 'MySQL', icon: SiMysql, color: '#00758F' },
       { name: 'PostgreSQL', icon: SiPostgresql, color: '#336791' },
       { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
+      { name: 'Elasticsearch', icon: SiElasticsearch, color: '#006F78' },
+      { name: 'Redis', icon: SiRedis, color: '#B91C1C' },
       { name: 'SQL Query Optimization', icon: TbDatabaseCog, color: '#0F766E' },
       { name: 'Database Indexing', icon: TbDatabase, color: '#475569' },
     ],
@@ -70,6 +72,7 @@ export const skillCategories = [
     skills: [
       { name: 'Docker', icon: SiDocker, color: '#1D63ED' },
       { name: 'Azure', icon: VscAzure, color: '#0078D4' },
+      { name: 'Azure DevOps', icon: VscAzureDevops, color: '#0078D4' },
       { name: 'GitHub Actions', icon: SiGithubactions, color: '#2088FF' },
       { name: 'Git', icon: SiGit, color: '#F05032' },
       { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
