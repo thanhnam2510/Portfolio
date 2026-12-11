@@ -26,8 +26,7 @@
     "title": "Giới thiệu",
     "summary": [
       "Tôi là kỹ sư phần mềm fullstack có kinh nghiệm thực tế với C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular và PostgreSQL. Tôi phát triển RESTful API, tối ưu truy vấn SQL, xây dựng tính năng thời gian thực với SignalR và tích hợp API bên thứ ba.",
-      "Tôi có nền tảng về thiết kế hệ thống, microservices, ứng dụng doanh nghiệp và xử lý vấn đề kỹ thuật. Tôi từng dẫn dắt nhóm 4–5 lập trình viên và tự thiết kế, phát triển sản phẩm phần mềm fullstack.",
-      "Tôi sử dụng thành thạo các công cụ hỗ trợ lập trình bằng AI để viết mã, gỡ lỗi, tái cấu trúc mã, thiết kế giải pháp và viết tài liệu kỹ thuật."
+      "Tôi có nền tảng về thiết kế hệ thống, microservices, ứng dụng doanh nghiệp và xử lý vấn đề kỹ thuật. Tôi từng dẫn dắt nhóm 4–5 lập trình viên và tự thiết kế, phát triển sản phẩm phần mềm fullstack."
     ],
     "stats": {
       "clients": "Khách hàng đã phục vụ",
@@ -41,7 +40,7 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Cơ sở dữ liệu",
-      "realtime": "Realtime & Messaging",
+      "realtime": "Giao tiếp thời gian thực",
       "devops": "DevOps & Công cụ",
       "learning": "Đang học"
     }
@@ -156,9 +155,7 @@
         "Realtime qua SignalR cho chat, thông báo và trạng thái online; họp video với LiveKit",
         "Frontend Angular 22 zoneless với signals và Material 3; song ngữ Việt/Anh, giao diện sáng/tối",
         "Kiểm thử nhiều lớp: unit test backend/frontend, test API và e2e trên trình duyệt",
-        "Tối ưu truy vấn EF Core bằng truy vấn chỉ đọc không theo dõi thay đổi và chỉ lấy các trường cần thiết. Dùng index ghép trên MySQL và phân trang theo con trỏ cho lịch sử chat.",
-        "Dùng công cụ hỗ trợ lập trình bằng AI để thiết kế phần mềm, tạo mã, gỡ lỗi, tái cấu trúc mã và viết tài liệu kỹ thuật.",
-        "Rà soát và kiểm chứng mã cũng như đề xuất kỹ thuật do AI tạo trước khi đưa vào ứng dụng."
+        "Tối ưu truy vấn EF Core bằng truy vấn chỉ đọc không theo dõi thay đổi và chỉ lấy các trường cần thiết. Dùng index ghép trên MySQL và phân trang theo con trỏ cho lịch sử chat."
       ],
       "shots": {
         "home": "Tổng quan",
@@ -196,7 +193,7 @@
       "contributions": [
         "Phát triển REST API bằng C# và .NET 10, cùng giao diện Angular 8 cho khóa học, phân công, lịch học và theo dõi học viên.",
         "Xây dựng báo cáo hoàn thành, báo cáo quá hạn và chức năng xuất dữ liệu bằng truy vấn và stored procedure trên SQL Server.",
-        "Tích hợp RabbitMQ và email thông báo trong kiến trúc microservices hiện có. Xử lý lỗi tích hợp và sai lệch quy tắc đào tạo."
+        "Triển khai thông báo qua email và xử lý lỗi trong quy trình đào tạo."
       ],
       "outcome": "Quản trị viên có thể xác định khóa đã quá hạn, bố trí đào tạo lại và xuất dữ liệu hoàn thành."
     },

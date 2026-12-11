@@ -40,7 +40,7 @@ export const clientProjectGroups = [
       {
         key: 'mfott',
         teamSize: 5,
-        technologies: ['C#', '.NET 10', 'Angular 8', 'SQL Server', 'Stored Procedures', 'Microservices', 'DDD', 'RabbitMQ', 'REST APIs', 'Email'],
+        technologies: ['C#', '.NET 10', 'Angular 8', 'SQL Server', 'Stored Procedures', 'REST APIs', 'Email'],
       },
       {
         key: 'mexApp',

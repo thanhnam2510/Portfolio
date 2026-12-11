@@ -1,12 +1,12 @@
 import {
   SiAngular, SiReact, SiNextdotjs, SiTypescript, SiJavascript, SiHtml5, SiCss3, SiSass, SiTailwindcss,
   SiMaterialdesign, SiDotnet, SiNodedotjs, SiNestjs, SiGraphql, SiMysql, SiPostgresql, SiMongodb, SiElasticsearch, SiRedis,
-  SiRabbitmq, SiWebrtc, SiDocker, SiGithubactions, SiGit, SiPostman, SiSwagger,
+  SiWebrtc, SiDocker, SiGithubactions, SiGit, SiPostman, SiSwagger,
 } from 'react-icons/si'
 import { DiMsqlServer } from 'react-icons/di'
 import { VscAzure, VscAzureDevops } from 'react-icons/vsc'
 import {
-  TbBrandCSharp, TbDatabaseCog, TbApi, TbTopologyStar3, TbPlugConnected, TbServer2, TbBrain, TbCloud,
+  TbBrandCSharp, TbDatabaseCog, TbApi, TbTopologyStar3, TbPlugConnected, TbServer2, TbCloud,
   TbLayout, TbServerBolt, TbDatabase, TbBolt, TbTools, TbBook,
 } from 'react-icons/tb'
 
@@ -63,7 +63,6 @@ export const skillCategories = [
     skills: [
       { name: 'SignalR', icon: TbPlugConnected, color: '#512BD4' },
       { name: 'LiveKit / WebRTC', icon: SiWebrtc, color: '#333333' },
-      { name: 'RabbitMQ', icon: SiRabbitmq, color: '#FF6600' },
     ],
   },
   {
@@ -78,7 +77,6 @@ export const skillCategories = [
       { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
       { name: 'Swagger', icon: SiSwagger, color: '#4E8B1F' },
       { name: 'VPS & Hosting', icon: TbServer2, color: '#475569' },
-      { name: 'AI-assisted Development', icon: TbBrain, color: '#9D174D' },
     ],
   },
   {

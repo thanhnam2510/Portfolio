@@ -26,8 +26,7 @@
     "title": "About",
     "summary": [
       "Fullstack Software Engineer with hands-on experience in C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular, and PostgreSQL. Skilled in RESTful API development, SQL query optimization, real-time communication using SignalR, and third-party API integrations.",
-      "Strong background in system design, microservices, enterprise applications, and technical problem-solving. Led a team of 4–5 developers and independently designed and developed fullstack software products.",
-      "Proficient in using AI-assisted development tools for coding, debugging, refactoring, solution design, and technical documentation."
+      "Strong background in system design, microservices, enterprise applications, and technical problem-solving. Led a team of 4–5 developers and independently designed and developed fullstack software products."
     ],
     "stats": {
       "clients": "Clients Served",
@@ -41,7 +40,7 @@
       "frontend": "Frontend",
       "backend": "Backend",
       "database": "Databases",
-      "realtime": "Realtime & Messaging",
+      "realtime": "Real-time Communication",
       "devops": "DevOps & Tools",
       "learning": "Currently learning"
     }
@@ -156,9 +155,7 @@
         "Realtime via SignalR for chat, notifications and presence; video meetings on LiveKit",
         "Zoneless Angular 22 frontend with signals and Material 3; Vietnamese/English, light/dark themes",
         "Tested at several levels: backend/frontend unit tests, API tests and browser e2e",
-        "Applied EF Core query optimization through no-tracking reads and projections. Used composite MySQL indexes and cursor-based pagination for chat history.",
-        "Leveraged AI-assisted development tools for software design, code generation, debugging, refactoring, and technical documentation.",
-        "Reviewed and validated AI-generated code and technical recommendations before integrating them into the application."
+        "Applied EF Core query optimization through no-tracking reads and projections. Used composite MySQL indexes and cursor-based pagination for chat history."
       ],
       "shots": {
         "home": "Overview",
@@ -196,7 +193,7 @@
       "contributions": [
         "Developed REST APIs in C# and .NET 10, and Angular 8 interfaces for courses, assignments, scheduling and trainee progress.",
         "Built completion and overdue reports and data export using SQL Server queries and stored procedures.",
-        "Integrated RabbitMQ and email notifications in the existing microservices architecture. Investigated integration issues and defects in training rules."
+        "Implemented email notifications and resolved defects in training workflows."
       ],
       "outcome": "Administrators can identify overdue assignments, schedule retraining and export completion records."
     },
