@@ -15,7 +15,7 @@
     "greeting": "Hello, I'm",
     "name": "Nguyen Huu Thanh Nam",
     "title": "Middle Fullstack Software Engineer",
-    "description": "I build enterprise applications with C#, ASP.NET Core, EF Core, React, Angular, and PostgreSQL.",
+    "description": "I build enterprise applications with C#/.NET, Angular, and React.",
     "projectsBtn": "View Projects",
     "downloadCv": "Download CV",
     "current": "Currently: Software Engineer at Amaris Consulting",
@@ -25,8 +25,8 @@
   "about": {
     "title": "About",
     "summary": [
-      "Fullstack Software Engineer with hands-on experience in C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular, and PostgreSQL. Skilled in RESTful API development, SQL query optimization, real-time communication using SignalR, and third-party API integrations.",
-      "Strong background in system design, microservices, enterprise applications, and technical problem-solving. Led a team of 4–5 developers and independently designed and developed fullstack software products."
+      "Fullstack Software Engineer building enterprise applications with C# and ASP.NET Core on the backend and Angular and React on the frontend.",
+      "Developed REST APIs with Entity Framework Core, optimized SQL queries, and built real-time features with SignalR. Independently built TeamFlow with .NET and Angular."
     ],
     "stats": {
       "clients": "Clients Served",
@@ -69,11 +69,8 @@
       "period": "March 2023 - November 2025",
       "type": "On-site",
       "descriptions": {
-        "desc1": "Developed and maintained web applications using modern front-end and back-end technologies, ensuring seamless integration and optimal performance",
-        "desc2": "Collaborated with cross-functional teams, including designers, product managers, and QA engineers, to deliver high-quality software products within tight deadlines",
-        "desc3": "Designed and implemented RESTful APIs to facilitate efficient communication between front-end and back-end systems",
-        "desc4": "Conducted code reviews and provided mentorship to junior developers to maintain code quality and foster team growth",
-        "desc5": "Led a small team of 4-5 developers as a TechLead, overseeing project planning, task delegation, and technical guidance to ensure timely delivery and alignment with project goals"
+        "desc1": "Developed loyalty features in C#/.NET, a tree management website in Angular, and an e-commerce mini app in React.",
+        "desc2": "Designed and implemented REST APIs and collaborated with designers, product managers, and QA engineers."
       }
     },
     "sevago": {
@@ -86,7 +83,7 @@
       "descriptions": {
         "desc1": "Built features for a production application covering stage tracking, gold quality control and employee productivity reporting.",
         "desc2": "Developed with React and .NET 9. Worked with MySQL, SQL Server, Elasticsearch and Redis on the application deployed to Azure.",
-        "desc3": "Contributed to feature design, performance improvements, code review and testing."
+        "desc3": "Contributed to feature design, performance improvements, and testing."
       }
     }
   },
@@ -219,7 +216,7 @@
       "contributions": [
         "Implemented React screens and .NET 9 APIs for stage tracking, quality control and productivity reporting.",
         "Worked with MySQL, SQL Server, Elasticsearch and Redis, and validated production-stage API flows with Postman.",
-        "Contributed to feature design, performance improvements and review and testing for the Azure deployment."
+        "Contributed to feature design, performance improvements, and testing for the Azure deployment."
       ],
       "outcome": "Enabled production-stage tracking, gold quality checks and employee productivity reports in the application."
     },
@@ -228,10 +225,9 @@
       "period": "March 2023 - November 2025",
       "role": "Fullstack Developer",
       "summary": "Customer loyalty platform for points, rewards and purchase-related services, deployed for more than 15 customers across Vietnam.",
-      "workflow": "Shoppers earn points through purchases and eligible activities, redeem points for gifts and access loyalty services on mobile. Businesses connect the platform with their point-of-sale and customer channels.",
+      "workflow": "Shoppers earn points through purchases and eligible activities, redeem points for gifts and access loyalty services on mobile.",
       "contributions": [
-        "Implemented point accrual and reward redemption using C#, .NET Core 3.1, Node.js and MySQL.",
-        "Integrated KiotViet POS and Zalo Official Account alongside online payments, shipping and mini-games.",
+        "Implemented point accrual and reward redemption using C#, .NET Core 3.1, and MySQL.",
         "Contributed to development and rollout for customer deployments using Docker and Swagger."
       ],
       "outcome": "The rollout supported more than 15 customers and gave shoppers a mobile flow for earning points and redeeming rewards."
@@ -245,7 +241,7 @@
       "contributions": [
         "Built the customer contribution and code-based tree activation flows.",
         "Implemented monitoring views for growth, location, area, status and photos.",
-        "Integrated company news and mini apps into the site. Worked with Angular, Tailwind CSS, NestJS, C# and REST and Zalo APIs."
+        "Built website features with Angular and Tailwind CSS and worked with C# and REST APIs."
       ],
       "outcome": "Customers can activate their contributed trees online and revisit their location, photos and growth records."
     },
@@ -254,11 +250,10 @@
       "period": "July - December 2024",
       "role": "Fullstack Developer",
       "summary": "React-based e-commerce mini app covering product discovery, checkout, online payments and order history.",
-      "workflow": "Shoppers browse and filter products, add items to a cart, place orders, pay through VNPay and review their order and payment history.",
+      "workflow": "Shoppers browse and filter products, add items to a cart, place orders, pay online and review their order and payment history.",
       "contributions": [
         "Implemented product listing, filtering, cart and checkout in React and JavaScript.",
-        "Connected the frontend to backend APIs and built customer profiles, order history and payment history.",
-        "Integrated Zalo, KiotViet, VNPay and Grab across the shopping, payment, point-of-sale and delivery flows. Debugged integration issues."
+        "Connected the frontend to backend APIs and built customer profiles, order history and payment history."
       ],
       "outcome": "Customers can complete purchases and review orders and payments within the mini app."
     }
@@ -273,7 +268,7 @@
   },
   "contact": {
     "title": "Contact",
-    "note": "Open to middle fullstack opportunities with C#/.NET, React, Node.js, Next.js, and modern web technologies.",
+    "note": "Open to middle fullstack opportunities with C#/.NET, Angular, and React.",
     "labels": {
       "email": "Email",
       "mobile": "Mobile",

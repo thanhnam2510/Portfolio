@@ -1,12 +1,12 @@
 import {
   SiAngular, SiReact, SiNextdotjs, SiTypescript, SiJavascript, SiHtml5, SiCss3, SiSass, SiTailwindcss,
-  SiMaterialdesign, SiDotnet, SiNodedotjs, SiNestjs, SiGraphql, SiMysql, SiPostgresql, SiMongodb, SiElasticsearch, SiRedis,
+  SiMaterialdesign, SiDotnet, SiGraphql, SiMysql, SiPostgresql, SiMongodb, SiElasticsearch, SiRedis,
   SiWebrtc, SiDocker, SiGithubactions, SiGit, SiPostman, SiSwagger,
 } from 'react-icons/si'
 import { DiMsqlServer } from 'react-icons/di'
 import { VscAzure, VscAzureDevops } from 'react-icons/vsc'
 import {
-  TbBrandCSharp, TbDatabaseCog, TbApi, TbTopologyStar3, TbPlugConnected, TbServer2, TbCloud,
+  TbBrandCSharp, TbDatabaseCog, TbApi, TbPlugConnected, TbServer2, TbCloud,
   TbLayout, TbServerBolt, TbDatabase, TbBolt, TbTools, TbBook,
 } from 'react-icons/tb'
 
@@ -36,11 +36,8 @@ export const skillCategories = [
       { name: 'C#', icon: TbBrandCSharp, color: '#68217A' },
       { name: '.NET / ASP.NET Core', icon: SiDotnet, color: '#512BD4' },
       { name: 'Entity Framework Core', icon: TbDatabaseCog, color: '#512BD4' },
-      { name: 'Node.js', icon: SiNodedotjs, color: '#3C873A' },
-      { name: 'Express / NestJS', icon: SiNestjs, color: '#E0234E' },
       { name: 'RESTful API', icon: TbApi, color: '#4F46E5' },
       { name: 'GraphQL', icon: SiGraphql, color: '#E10098' },
-      { name: 'Microservices & DDD', icon: TbTopologyStar3, color: '#0F766E' },
     ],
   },
   {

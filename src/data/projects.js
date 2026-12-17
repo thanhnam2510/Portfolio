@@ -64,17 +64,17 @@ export const clientProjectGroups = [
       {
         key: 'pandaloyalty',
         teamSize: 5,
-        technologies: ['Node.js', 'C# (.NET Core 3.1)', 'MySQL', 'Docker', 'Zalo API', 'KiotViet API', 'QR', 'MVC', 'Swagger'],
+        technologies: ['C# (.NET Core 3.1)', 'MySQL', 'Docker', 'QR', 'MVC', 'Swagger'],
       },
       {
         key: 'plantManagement',
         teamSize: 5,
-        technologies: ['C#', 'NestJS', 'Angular', 'Tailwind CSS', 'PostgreSQL', 'REST APIs', 'Zalo API', 'Postman'],
+        technologies: ['Angular', 'C#', 'Tailwind CSS', 'PostgreSQL', 'REST APIs', 'Postman'],
       },
       {
         key: 'saleMiniapp',
         teamSize: 4,
-        technologies: ['React', 'JavaScript', 'Docker', 'REST APIs', 'Zalo API', 'VNPay', 'KiotViet', 'Grab', 'Postman'],
+        technologies: ['React', 'JavaScript', 'Docker', 'REST APIs', 'Postman'],
       },
     ],
   },

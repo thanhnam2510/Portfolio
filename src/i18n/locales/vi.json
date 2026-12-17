@@ -15,7 +15,7 @@
     "greeting": "Xin chào, tôi là",
     "name": "Nguyễn Hữu Thành Nam",
     "title": "Middle Fullstack Software Engineer",
-    "description": "Tôi phát triển ứng dụng doanh nghiệp với C#, ASP.NET Core, EF Core, React, Angular và PostgreSQL.",
+    "description": "Tôi phát triển ứng dụng doanh nghiệp với C#/.NET, Angular và React.",
     "projectsBtn": "Xem dự án",
     "downloadCv": "Tải CV",
     "current": "Hiện tại: Software Engineer tại Amaris Consulting",
@@ -25,8 +25,8 @@
   "about": {
     "title": "Giới thiệu",
     "summary": [
-      "Tôi là kỹ sư phần mềm fullstack có kinh nghiệm thực tế với C#, ASP.NET Core, Entity Framework Core, ReactJS, Angular và PostgreSQL. Tôi phát triển RESTful API, tối ưu truy vấn SQL, xây dựng tính năng thời gian thực với SignalR và tích hợp API bên thứ ba.",
-      "Tôi có nền tảng về thiết kế hệ thống, microservices, ứng dụng doanh nghiệp và xử lý vấn đề kỹ thuật. Tôi từng dẫn dắt nhóm 4–5 lập trình viên và tự thiết kế, phát triển sản phẩm phần mềm fullstack."
+      "Tôi là kỹ sư phần mềm fullstack, phát triển ứng dụng doanh nghiệp với C# và ASP.NET Core ở backend, Angular và React ở frontend.",
+      "Tôi phát triển REST API với Entity Framework Core, tối ưu truy vấn SQL và xây dựng tính năng thời gian thực với SignalR. Tôi tự xây dựng TeamFlow bằng .NET và Angular."
     ],
     "stats": {
       "clients": "Khách hàng đã phục vụ",
@@ -69,11 +69,8 @@
       "period": "Tháng 3/2023 - Tháng 11/2025",
       "type": "On-site",
       "descriptions": {
-        "desc1": "Phát triển và duy trì các ứng dụng web sử dụng công nghệ front-end và back-end hiện đại, đảm bảo tích hợp liền mạch và hiệu suất tối ưu",
-        "desc2": "Hợp tác với các team đa chức năng, bao gồm designers, product managers, và QA engineers, để giao các sản phẩm phần mềm chất lượng cao trong thời hạn chặt chẽ",
-        "desc3": "Thiết kế và triển khai RESTful APIs để tạo điều kiện giao tiếp hiệu quả giữa hệ thống front-end và back-end",
-        "desc4": "Thực hiện code review và cung cấp mentorship cho các junior developers để duy trì chất lượng code và thúc đẩy sự phát triển của team",
-        "desc5": "Lãnh đạo một team nhỏ gồm 4-5 developers với vai trò TechLead, giám sát lập kế hoạch dự án, phân công nhiệm vụ, và hướng dẫn kỹ thuật để đảm bảo giao hàng đúng hạn và phù hợp với mục tiêu dự án"
+        "desc1": "Phát triển tính năng khách hàng thân thiết bằng C#/.NET, website quản lý cây trồng bằng Angular và mini app bán hàng bằng React.",
+        "desc2": "Thiết kế và triển khai REST API, phối hợp với nhóm thiết kế, quản lý sản phẩm và kiểm thử."
       }
     },
     "sevago": {
@@ -86,7 +83,7 @@
       "descriptions": {
         "desc1": "Phát triển tính năng theo dõi công đoạn sản xuất, kiểm soát chất lượng vàng và báo cáo năng suất theo nhân sự.",
         "desc2": "Phát triển với React và .NET 9. Sử dụng MySQL, SQL Server, Elasticsearch và Redis trong ứng dụng triển khai trên Azure.",
-        "desc3": "Tham gia thiết kế tính năng, cải thiện hiệu năng, rà soát mã và kiểm thử."
+        "desc3": "Tham gia thiết kế tính năng, cải thiện hiệu năng và kiểm thử."
       }
     }
   },
@@ -219,7 +216,7 @@
       "contributions": [
         "Phát triển giao diện React và API .NET 9 cho theo dõi công đoạn, kiểm soát chất lượng và báo cáo năng suất.",
         "Làm việc với MySQL, SQL Server, Elasticsearch và Redis. Dùng Postman để kiểm thử API theo từng công đoạn sản xuất.",
-        "Tham gia thiết kế tính năng, cải thiện hiệu năng, review code và kiểm thử ứng dụng triển khai trên Azure."
+        "Tham gia thiết kế tính năng, cải thiện hiệu năng và kiểm thử ứng dụng triển khai trên Azure."
       ],
       "outcome": "Ứng dụng hỗ trợ theo dõi công đoạn, đối chiếu chất lượng vàng và xem báo cáo năng suất nhân sự."
     },
@@ -228,10 +225,9 @@
       "period": "Tháng 03/2023 - 11/2025",
       "role": "Lập trình viên Fullstack",
       "summary": "Nền tảng tích điểm, đổi quà và chăm sóc khách hàng đã triển khai cho hơn 15 khách hàng tại Việt Nam.",
-      "workflow": "Người mua tích điểm qua giao dịch và hoạt động đủ điều kiện, dùng điểm đổi quà và truy cập chương trình trên điện thoại. Doanh nghiệp kết nối với hệ thống bán hàng và các kênh chăm sóc khách hàng.",
+      "workflow": "Người mua tích điểm qua giao dịch và hoạt động đủ điều kiện, dùng điểm đổi quà và truy cập chương trình trên điện thoại.",
       "contributions": [
-        "Triển khai luồng tích điểm và đổi quà bằng C#, .NET Core 3.1, Node.js và MySQL.",
-        "Tích hợp KiotViet POS, Zalo Official Account cùng các dịch vụ thanh toán, giao hàng và mini-game.",
+        "Triển khai luồng tích điểm và đổi quà bằng C#, .NET Core 3.1 và MySQL.",
         "Tham gia phát triển và triển khai bản dành cho khách hàng qua Docker, sử dụng Swagger khi làm việc với API."
       ],
       "outcome": "Triển khai cho hơn 15 khách hàng và cung cấp luồng tích điểm, đổi quà trên thiết bị di động."
@@ -245,7 +241,7 @@
       "contributions": [
         "Xây dựng luồng đóng góp và kích hoạt cây bằng mã trên website.",
         "Triển khai giao diện theo dõi sinh trưởng, vị trí, khu vực, tình trạng và hình ảnh.",
-        "Tích hợp tin tức doanh nghiệp và mini app. Làm việc với Angular, Tailwind CSS, NestJS, C# cùng REST API và Zalo API."
+        "Xây dựng tính năng trên website với Angular và Tailwind CSS, làm việc với C# và REST API."
       ],
       "outcome": "Khách hàng có thể kích hoạt cây trực tuyến và tra cứu lại vị trí, ảnh và quá trình sinh trưởng."
     },
@@ -254,11 +250,10 @@
       "period": "Tháng 07-12/2024",
       "role": "Lập trình viên Fullstack",
       "summary": "Mini app bán hàng bằng React hỗ trợ duyệt sản phẩm, đặt hàng, thanh toán và tra cứu lịch sử mua hàng.",
-      "workflow": "Người mua xem và lọc sản phẩm, thêm vào giỏ, đặt hàng, thanh toán qua VNPay rồi xem lịch sử đơn hàng và giao dịch.",
+      "workflow": "Người mua xem và lọc sản phẩm, thêm vào giỏ, đặt hàng, thanh toán trực tuyến rồi xem lịch sử đơn hàng và giao dịch.",
       "contributions": [
         "Phát triển danh mục sản phẩm, bộ lọc, giỏ hàng và luồng đặt hàng bằng React và JavaScript.",
-        "Kết nối giao diện với API backend. Xây dựng hồ sơ khách hàng, lịch sử đơn và lịch sử thanh toán.",
-        "Tích hợp Zalo, KiotViet, VNPay và Grab cho các luồng mua hàng, xử lý giao dịch và giao hàng. Xử lý lỗi tích hợp."
+        "Kết nối giao diện với API backend. Xây dựng hồ sơ khách hàng, lịch sử đơn và lịch sử thanh toán."
       ],
       "outcome": "Khách hàng có thể hoàn tất giao dịch và kiểm tra đơn hàng, thanh toán ngay trong mini app."
     }
@@ -273,7 +268,7 @@
   },
   "contact": {
     "title": "Liên hệ",
-    "note": "Mình đang mở cho cơ hội middle fullstack với C#/.NET, React, Node.js, Next.js, và các công nghệ web hiện đại.",
+    "note": "Tôi đang tìm cơ hội Middle Fullstack với C#/.NET, Angular và React.",
     "labels": {
       "email": "Email",
       "mobile": "Mobile",
